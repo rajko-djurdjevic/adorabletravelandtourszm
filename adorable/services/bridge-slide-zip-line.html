@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Bridge Slide / Zip Line | Adorable Travel and Tours</title>
+  <link rel="stylesheet" href="../assets/css/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="nav-logo">
+        <img src="../assets/images/logo.png" alt="Adorable Travel and Tours Logo" />
+      </div>
+      <ul class="nav-links">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../services.html">Services</a></li>
+        <li><a href="../about.html">About Us</a></li>
+        <li><a href="../contact.html">Contact</a></li>
+      </ul>
+      <div class="currency-selector">
+        <select id="currencySwitch">
+          <option value="USD">USD</option>
+          <option value="ZMW">ZMW</option>
+        </select>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Banner – FULL COVER -->
+  <header class="hero">
+    <img src="../assets/images/banners/bridge-slide.jpg" alt="Bridge Slide Zip Line Victoria Falls" class="hero-img" />
+    <div class="hero-overlay">
+      <h1>Bridge Slide / Zip Line</h1>
+      <p>Soar between two countries — Zambia to Zimbabwe — on the world’s only cross-border slide</p>
+    </div>
+  </header>
+
+  <!-- Price Features Banner -->
+  <div class="price-features-banner">
+    <div class="price-amount">
+      <span class="price usd"><strong>$50</strong> per person</span>
+      <span class="price zmw" style="display:none;"><strong>ZK 1,250</strong> per person</span>
+    </div>
+    <div class="price-benefits">
+      <span class="benefit">✅ Free Date Change</span>
+      <span class="benefit">✅ No Booking Fees</span>
+      <span class="benefit">✅ Instant Confirmation</span>
+    </div>
+  </div>
+
+  <!-- Service Content -->
+  <section class="service-content">
+    <div class="container">
+
+      <section class="content-block">
+        <h2>✨ The Only Cross-Border Slide in the World</h2>
+        <p>
+          For those who want an unforgettable thrill with <strong>less intensity than bungee jumping</strong>, the <strong>Victoria Falls Bridge Slide** is perfect. 
+          This unique zip line sends you gliding **from Zambia into Zimbabwe** — the only slide on Earth that crosses an international border!
+        </p>
+        <p>
+          Enjoy panoramic views of the Zambezi River and the Batoka Gorge as you soar 111 meters above the rapids. 
+          It’s a fun, safe, and exhilarating experience for families, couples, and adventure seekers alike.
+        </p>
+      </section>
+
+      <section class="content-block">
+        <h2>⚠️ Important Requirements</h2>
+        <ul>
+          <li><strong>Minimum age</strong>: 6 years old</li>
+          <li><strong>Maximum weight</strong>: 140 kg (308 lbs)</li>
+          <li><strong>Not recommended</strong> for guests with high blood pressure, heart conditions, or back problems</li>
+        </ul>
+      </section>
+
+      <section class="content-block">
+        <h2>✅ What’s Included</h2>
+        <p>All safety gear, professional briefing, and the slide experience itself.</p>
+        <h3 style="margin-top: 20px; color: var(--accent-red);">❌ Not Included</h3>
+        <p>Hotel pickup & drop-off (available on request — confirm when booking via WhatsApp).</p>
+      </section>
+
+      <!-- Map -->
+      <section class="map-block">
+        <h2>📍 Tour Location</h2>
+        <img src="../assets/images/maps/victoria-falls-bridge.jpg" alt="Victoria Falls Bridge Map" class="map-img" />
+        <p class="map-caption">Victoria Falls Bridge, Zimbabwe (between Livingstone & Victoria Falls)</p>
+      </section>
+    </div>
+  </section>
+
+  <!-- Social Section -->
+  <section class="social-section">
+    <h2>Follow & Review Us</h2>
+    <div class="social-buttons">
+      <a href="https://www.zambiadirectory.com/livingstone/tourism-accommodation/adorable-travel-and-tours" target="_blank" class="social-btn zambiadirectory">Zambia Directory</a>
+      <a href="https://web.facebook.com/profile.php?id=100082251351582" target="_blank" class="social-btn facebook">Facebook</a>
+      <a href="https://www.tripadvisor.com/Attraction_Review-g298089-d19525541-Reviews-Adorable_Travel_and_Tours-Livingstone_Southern_Province.html" target="_blank" class="social-btn tripadvisor">TripAdvisor</a>
+      <a href="https://www.realadventures.com/1287190_Adorable-Travel-and-Tours" target="_blank" class="social-btn realadventures">RealAdventures</a>
+    </div>
+  </section>
+
+  <!-- Floating Book Now + Price -->
+  <div class="book-now-float-container">
+    <div class="book-now-price usd">$50</div>
+    <div class="book-now-price zmw" style="display:none;">ZK 1,250</div>
+    <a href="https://wa.me/260976259425?text=Hi%2C%20I%27d%20like%20to%20book%20the%20Bridge%20Slide%2FZip%20Line%20for%20%5Bnumber%5D%20people%21" 
+       class="book-now-btn" 
+       target="_blank">
+      BOOK NOW
+    </a>
+  </div>
+
+  <footer class="footer">
+    <p>&copy; 2025 Adorable Travel and Tours | Livingstone, Zambia</p>
+  </footer>
+
+  <script src="../assets/js/main.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const currencySwitch = document.getElementById('currencySwitch');
+      const floatUSD = document.querySelector('.book-now-price.usd');
+      const floatZMW = document.querySelector('.book-now-price.zmw');
+
+      currencySwitch.addEventListener('change', () => {
+        if (currencySwitch.value === 'USD') {
+          floatUSD.style.display = 'block';
+          floatZMW.style.display = 'none';
+        } else {
+          floatUSD.style.display = 'none';
+          floatZMW.style.display = 'block';
+        }
+      });
+    });
+  </script>
+</body>
+</html>

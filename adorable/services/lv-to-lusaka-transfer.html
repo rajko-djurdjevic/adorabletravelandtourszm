@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Livingstone to Lusaka Transfer | Adorable Travel and Tours</title>
+  <link rel="stylesheet" href="../assets/css/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="nav-logo">
+        <img src="../assets/images/logo.png" alt="Adorable Travel and Tours Logo" />
+      </div>
+      <ul class="nav-links">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../services.html">Services</a></li>
+        <li><a href="../about.html">About Us</a></li>
+        <li><a href="../contact.html">Contact</a></li>
+      </ul>
+      <div class="currency-selector">
+        <select id="currencySwitch">
+          <option value="USD">USD</option>
+          <option value="ZMW">ZMW</option>
+        </select>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Banner – FULL COVER -->
+  <header class="hero">
+    <img src="../assets/images/banners/livingstone-to-lusaka.jpg" alt="Livingstone to Lusaka Road Transfer" class="hero-img" />
+    <div class="hero-overlay">
+      <h1>Livingstone → Lusaka Transfer</h1>
+      <p>Comfortable, safe, and reliable 8-hour journey between Zambia’s tourism and capital cities</p>
+    </div>
+  </header>
+
+  <!-- Price Features Banner -->
+  <div class="price-features-banner">
+    <div class="price-amount">
+      <span class="price usd"><strong>$170</strong> per person</span>
+      <span class="price zmw" style="display:none;"><strong>ZK 4,250</strong> per person</span>
+    </div>
+    <div class="price-benefits">
+      <span class="benefit">✅ Free Date Change</span>
+      <span class="benefit">✅ No Booking Fees</span>
+      <span class="benefit">✅ Instant Confirmation</span>
+    </div>
+  </div>
+
+  <!-- Service Content -->
+  <section class="service-content">
+    <div class="container">
+
+      <section class="content-block">
+        <h2>🚌 Long-Distance Transfer Done Right</h2>
+        <p>
+          Traveling from **Livingstone** (tourist hub of Victoria Falls) to **Lusaka** (Zambia’s capital)? 
+          Our road transfer offers a **comfortable, stress-free journey** in a well-maintained, air-conditioned vehicle with a professional Zambian driver.
+        </p>
+        <p>
+          The drive covers approximately **480 km** and takes **around 8 hours**, depending on road conditions and stops. 
+          We provide regular comfort breaks, bottled water, and assistance with your luggage — so you arrive relaxed and on time.
+        </p>
+        <p>
+          Ideal for solo travelers, families, or business guests who prefer a direct, private transfer over public transport.
+        </p>
+      </section>
+
+      <section class="content-block">
+        <h2>✅ What’s Included</h2>
+        <div class="inclusion-grid">
+          <div class="inclusion-item">Air-conditioned vehicle (car, van, or minibus)</div>
+          <div class="inclusion-item">Professional, English-speaking driver</div>
+          <div class="inclusion-item">Bottled mineral water</div>
+          <div class="inclusion-item">Luggage assistance</div>
+        </div>
+        <h3 style="margin-top: 20px; color: var(--accent-red);">❌ Not Included</h3>
+        <p>Meals, tips, personal expenses.</p>
+      </section>
+
+      <!-- Map -->
+      <section class="map-block">
+        <h2>📍 Route Overview</h2>
+        <img src="../assets/images/maps/livingstone-to-lusaka.jpg" alt="Livingstone to Lusaka Transfer Map" class="map-img" />
+        <p class="map-caption">Livingstone → Lusaka, Southern & Central Provinces, Zambia</p>
+      </section>
+    </div>
+  </section>
+
+  <!-- Social Section -->
+  <section class="social-section">
+    <h2>Follow & Review Us</h2>
+    <div class="social-buttons">
+      <a href="https://www.zambiadirectory.com/livingstone/tourism-accommodation/adorable-travel-and-tours" target="_blank" class="social-btn zambiadirectory">Zambia Directory</a>
+      <a href="https://web.facebook.com/profile.php?id=100082251351582" target="_blank" class="social-btn facebook">Facebook</a>
+      <a href="https://www.tripadvisor.com/Attraction_Review-g298089-d19525541-Reviews-Adorable_Travel_and_Tours-Livingstone_Southern_Province.html" target="_blank" class="social-btn tripadvisor">TripAdvisor</a>
+      <a href="https://www.realadventures.com/1287190_Adorable-Travel-and-Tours" target="_blank" class="social-btn realadventures">RealAdventures</a>
+    </div>
+  </section>
+
+  <!-- Floating Book Now + Price -->
+  <div class="book-now-float-container">
+    <div class="book-now-price usd">$170</div>
+    <div class="book-now-price zmw" style="display:none;">ZK 4,250</div>
+    <a href="https://wa.me/260976259425?text=Hi%2C%20I%27d%20like%20to%20book%20a%20transfer%20from%20Livingstone%20to%20Lusaka%20for%20%5Bnumber%5D%20people.%20Preferred%20date%3A%20%5Bdate%5D" 
+       class="book-now-btn" 
+       target="_blank">
+      BOOK NOW
+    </a>
+  </div>
+
+  <footer class="footer">
+    <p>&copy; 2025 Adorable Travel and Tours | Livingstone, Zambia</p>
+  </footer>
+
+  <script src="../assets/js/main.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const currencySwitch = document.getElementById('currencySwitch');
+      const floatUSD = document.querySelector('.book-now-price.usd');
+      const floatZMW = document.querySelector('.book-now-price.zmw');
+
+      currencySwitch.addEventListener('change', () => {
+        if (currencySwitch.value === 'USD') {
+          floatUSD.style.display = 'block';
+          floatZMW.style.display = 'none';
+        } else {
+          floatUSD.style.display = 'none';
+          floatZMW.style.display = 'block';
+        }
+      });
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Livingstone to Kazungula Border Transfer | Adorable Travel and Tours</title>
+  <link rel="stylesheet" href="../assets/css/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="nav-logo">
+        <img src="../assets/images/logo.png" alt="Adorable Travel and Tours Logo" />
+      </div>
+      <ul class="nav-links">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../services.html">Services</a></li>
+        <li><a href="../about.html">About Us</a></li>
+        <li><a href="../contact.html">Contact</a></li>
+      </ul>
+      <div class="currency-selector">
+        <select id="currencySwitch">
+          <option value="USD">USD</option>
+          <option value="ZMW">ZMW</option>
+        </select>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Banner – FULL COVER -->
+  <header class="hero">
+    <img src="../assets/images/banners/kazungula-transfer.jpg" alt="Livingstone to Kazungula Border Transfer" class="hero-img" />
+    <div class="hero-overlay">
+      <h1>Livingstone → Kazungula Border Transfer</h1>
+      <p>Smooth, reliable transfer to the Chobe gateway — ready for your Botswana safari</p>
+    </div>
+  </header>
+
+  <!-- Price Features Banner -->
+  <div class="price-features-banner">
+    <div class="price-amount">
+      <span class="price usd"><strong>$50</strong> per person</span>
+      <span class="price zmw" style="display:none;"><strong>ZK 1,250</strong> per person</span>
+    </div>
+    <div class="price-benefits">
+      <span class="benefit">✅ Free Date Change</span>
+      <span class="benefit">✅ No Booking Fees</span>
+      <span class="benefit">✅ Instant Confirmation</span>
+    </div>
+  </div>
+
+  <!-- Service Content -->
+  <section class="service-content">
+    <div class="container">
+
+      <section class="content-block">
+        <h2>🚗 Hassle-Free Border Transfer</h2>
+        <p>
+          Heading to Chobe National Park in Botswana? Our transfer from **Livingstone to Kazungula Border** is the perfect first step. 
+          We’ll pick you up from **any hotel or lodge in Livingstone** and drop you at the **Zambian side of the Kazungula Border Post** — the main crossing into Botswana for Chobe safaris.
+        </p>
+        <p>
+          The drive is about **70 km and takes roughly 1 hour**, depending on traffic. Our drivers are local, professional, and ready to help with basic border guidance if needed.
+        </p>
+      </section>
+
+      <section class="content-block">
+        <h2>✅ What’s Included</h2>
+        <div class="inclusion-grid">
+          <div class="inclusion-item">Air-conditioned vehicle (car or van)</div>
+          <div class="inclusion-item">Bottled mineral water</div>
+          <div class="inclusion-item">Assistance with border crossing info</div>
+          <div class="inclusion-item">Pickup from any Livingstone location</div>
+        </div>
+        <h3 style="margin-top: 20px; color: var(--accent-red);">❌ Not Included</h3>
+        <p>Botswana visa (if required), tips, full immigration processing (you must have your own passport and documents).</p>
+      </section>
+
+      <!-- Map -->
+      <section class="map-block">
+        <h2>📍 Route Overview</h2>
+        <img src="../assets/images/maps/livingstone-to-kazungula.jpg" alt="Livingstone to Kazungula Border Map" class="map-img" />
+        <p class="map-caption">Livingstone → Kazungula Border Post, Southern Province, Zambia</p>
+      </section>
+    </div>
+  </section>
+
+  <!-- Social Section -->
+  <section class="social-section">
+    <h2>Follow & Review Us</h2>
+    <div class="social-buttons">
+      <a href="https://www.zambiadirectory.com/livingstone/tourism-accommodation/adorable-travel-and-tours" target="_blank" class="social-btn zambiadirectory">Zambia Directory</a>
+      <a href="https://web.facebook.com/profile.php?id=100082251351582" target="_blank" class="social-btn facebook">Facebook</a>
+      <a href="https://www.tripadvisor.com/Attraction_Review-g298089-d19525541-Reviews-Adorable_Travel_and_Tours-Livingstone_Southern_Province.html" target="_blank" class="social-btn tripadvisor">TripAdvisor</a>
+      <a href="https://www.realadventures.com/1287190_Adorable-Travel-and-Tours" target="_blank" class="social-btn realadventures">RealAdventures</a>
+    </div>
+  </section>
+
+  <!-- Floating Book Now + Price -->
+  <div class="book-now-float-container">
+    <div class="book-now-price usd">$50</div>
+    <div class="book-now-price zmw" style="display:none;">ZK 1,250</div>
+    <a href="https://wa.me/260976259425?text=Hi%2C%20I%27d%20like%20to%20book%20a%20transfer%20from%20Livingstone%20to%20Kazungula%20Border%20for%20%5Bnumber%5D%20people.%20Pickup%20location%3A%20%5Bhotel%20name%5D" 
+       class="book-now-btn" 
+       target="_blank">
+      BOOK NOW
+    </a>
+  </div>
+
+  <footer class="footer">
+    <p>&copy; 2025 Adorable Travel and Tours | Livingstone, Zambia</p>
+  </footer>
+
+  <script src="../assets/js/main.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const currencySwitch = document.getElementById('currencySwitch');
+      const floatUSD = document.querySelector('.book-now-price.usd');
+      const floatZMW = document.querySelector('.book-now-price.zmw');
+
+      currencySwitch.addEventListener('change', () => {
+        if (currencySwitch.value === 'USD') {
+          floatUSD.style.display = 'block';
+          floatZMW.style.display = 'none';
+        } else {
+          floatUSD.style.display = 'none';
+          floatZMW.style.display = 'block';
+        }
+      });
+    });
+  </script>
+</body>
+</html>

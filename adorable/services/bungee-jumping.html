@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Bungee Jumping Victoria Falls | Adorable Travel and Tours</title>
+  <link rel="stylesheet" href="../assets/css/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="nav-logo">
+        <img src="../assets/images/logo.png" alt="Adorable Travel and Tours Logo" />
+      </div>
+      <ul class="nav-links">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../services.html">Services</a></li>
+        <li><a href="../about.html">About Us</a></li>
+        <li><a href="../contact.html">Contact</a></li>
+      </ul>
+      <div class="currency-selector">
+        <select id="currencySwitch">
+          <option value="USD">USD</option>
+          <option value="ZMW">ZMW</option>
+        </select>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Banner – FULL COVER -->
+  <header class="hero">
+    <img src="../assets/images/banners/bungee-jumping.jpg" alt="Bungee Jumping Victoria Falls" class="hero-img" />
+    <div class="hero-overlay">
+      <h1>Bungee Jumping Victoria Falls</h1>
+      <p>Leap 111m off the bridge — freefall toward the Zambezi River in one of the world’s most iconic jumps</p>
+    </div>
+  </header>
+
+  <!-- Price Features Banner -->
+  <div class="price-features-banner">
+    <div class="price-amount">
+      <span class="price usd"><strong>$170</strong> per person</span>
+      <span class="price zmw" style="display:none;"><strong>ZK 4,250</strong> per person</span>
+    </div>
+    <div class="price-benefits">
+      <span class="benefit">✅ Free Date Change</span>
+      <span class="benefit">✅ No Booking Fees</span>
+      <span class="benefit">✅ Instant Confirmation</span>
+    </div>
+  </div>
+
+  <!-- Service Content -->
+  <section class="service-content">
+    <div class="container">
+
+      <section class="content-block">
+        <h2>✨ The Ultimate Adrenaline Rush</h2>
+        <p>
+          Take the plunge from **111 meters** off the historic **Victoria Falls Bridge** — a jump praised by global thrill-seekers and celebrities like **Will Smith** and **Ewan McGregor**.
+        </p>
+        <p>
+          Though not the highest in the world, it’s widely regarded as **one of the best bungee jumps on Earth** — thanks to the **breathtaking backdrop of the Zambezi Gorge** and the raw power of freefalling toward the river below.
+        </p>
+        <p>
+          Operated by **Shearwater Zimbabwe** (the only licensed provider), this jump is safe, professional, and unforgettable.
+        </p>
+      </section>
+
+      <section class="content-block">
+        <h2>⚠️ Safety & Requirements</h2>
+        <ul>
+          <li><strong>Minimum age</strong>: 14 years old</li>
+          <li><strong>Weight limits</strong>: 40 kg – 120 kg</li>
+          <li><strong>Not recommended</strong> for guests with high blood pressure, heart conditions, or back problems</li>
+          <li>First-timers typically do a head-first dive; experienced jumpers can request flips or tricks</li>
+        </ul>
+      </section>
+
+      <section class="content-block">
+        <h2>✅ What’s Included</h2>
+        <p>Professional safety briefing, certified harness, jump experience, and photo/video packages available for purchase on-site.</p>
+        <h3 style="margin-top: 20px; color: var(--accent-red);">❌ Not Included</h3>
+        <p>Hotel pickup & drop-off (ask when booking via WhatsApp if you need transport).</p>
+      </section>
+
+      <!-- Map -->
+      <section class="map-block">
+        <h2>📍 Jump Location</h2>
+        <img src="../assets/images/maps/victoria-falls-bridge.jpg" alt="Bungee Jump Location Map" class="map-img" />
+        <p class="map-caption">Victoria Falls Bridge, Zimbabwe — between Zambia and Zimbabwe</p>
+      </section>
+    </div>
+  </section>
+
+  <!-- Social Section -->
+  <section class="social-section">
+    <h2>Follow & Review Us</h2>
+    <div class="social-buttons">
+      <a href="https://www.zambiadirectory.com/livingstone/tourism-accommodation/adorable-travel-and-tours" target="_blank" class="social-btn zambiadirectory">Zambia Directory</a>
+      <a href="https://web.facebook.com/profile.php?id=100082251351582" target="_blank" class="social-btn facebook">Facebook</a>
+      <a href="https://www.tripadvisor.com/Attraction_Review-g298089-d19525541-Reviews-Adorable_Travel_and_Tours-Livingstone_Southern_Province.html" target="_blank" class="social-btn tripadvisor">TripAdvisor</a>
+      <a href="https://www.realadventures.com/1287190_Adorable-Travel-and-Tours" target="_blank" class="social-btn realadventures">RealAdventures</a>
+    </div>
+  </section>
+
+  <!-- Floating Book Now + Price -->
+  <div class="book-now-float-container">
+    <div class="book-now-price usd">$170</div>
+    <div class="book-now-price zmw" style="display:none;">ZK 4,250</div>
+    <a href="https://wa.me/260976259425?text=Hi%2C%20I%27d%20like%20to%20book%20Bungee%20Jumping%20for%20%5Bnumber%5D%20people%21" 
+       class="book-now-btn" 
+       target="_blank">
+      BOOK NOW
+    </a>
+  </div>
+
+  <footer class="footer">
+    <p>&copy; 2025 Adorable Travel and Tours | Livingstone, Zambia</p>
+  </footer>
+
+  <script src="../assets/js/main.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const currencySwitch = document.getElementById('currencySwitch');
+      const floatUSD = document.querySelector('.book-now-price.usd');
+      const floatZMW = document.querySelector('.book-now-price.zmw');
+
+      currencySwitch.addEventListener('change', () => {
+        if (currencySwitch.value === 'USD') {
+          floatUSD.style.display = 'block';
+          floatZMW.style.display = 'none';
+        } else {
+          floatUSD.style.display = 'none';
+          floatZMW.style.display = 'block';
+        }
+      });
+    });
+  </script>
+</body>
+</html>

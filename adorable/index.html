@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Adorable Travel and Tours | Livingstone, Zambia</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="nav-logo">
+        <img src="assets/images/logo.png" alt="Adorable Travel and Tours Logo" />
+      </div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="currency-selector">
+        <select id="currencySwitch">
+          <option value="USD">USD</option>
+          <option value="ZMW">ZMW</option>
+        </select>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="slide active">
+      <img src="assets/images/banners/banner-elephant.jpg" alt="Chobe Elephants" class="hero-img" />
+      <div class="hero-overlay">
+        <h1>85,000 Elephants Await</h1>
+        <p>Witness Africa’s greatest elephant concentration along the Chobe River.</p>
+      </div>
+    </div>
+    <div class="slide">
+      <img src="assets/images/banners/banner-lion.jpg" alt="Lion Walk" class="hero-img" />
+      <div class="hero-overlay">
+        <h1>Walk With Lions</h1>
+        <p>Experience a once-in-a-lifetime lion encounter in the Zambian bush.</p>
+      </div>
+    </div>
+    <div class="slide">
+      <img src="assets/images/banners/banner-hippo.jpg" alt="Hippo Sightings" class="hero-img" />
+      <div class="hero-overlay">
+        <h1>River Giants: Hippos</h1>
+        <p>Spot hippos and crocodiles on a Zambezi sunset cruise.</p>
+      </div>
+    </div>
+    <div class="slide">
+      <img src="assets/images/banners/banner-crocodile.jpg" alt="Nile Crocodile" class="hero-img" />
+      <div class="hero-overlay">
+        <h1>Wildlife of the Zambezi</h1>
+        <p>From elephants to eagles — Southern Africa’s richest ecosystem.</p>
+      </div>
+    </div>
+  </header>
+
+  <section id="services-preview" class="services-preview">
+    <h2>Popular Tours</h2>
+    <div class="service-cards">
+      <div class="service-card">
+        <img src="assets/images/banners/chobe-2d2n.jpg" alt="Chobe Camping"/>
+        <h3>2 Days 2 Nights Chobe Camping</h3>
+        <p class="price usd">$280</p>
+        <p class="price zmw" style="display:none;">ZK 7,000</p>
+        <div class="card-buttons">
+          <a href="https://wa.me/260976259425?text=Hi%2C%20I%27d%20like%20to%20book%202%20Days%202%20Nights%20Chobe%20Camping" class="btn book-now">Book Now</a>
+          <a href="services/chobe-2-days-2-nights-camping.html" class="btn preview">Preview</a>
+        </div>
+      </div>
+      <div class="service-card">
+        <img src="assets/images/banners/bungee.jpg" alt="Bungee Jumping"/>
+        <h3>Bungee Jumping</h3>
+        <p class="price usd">$110</p>
+        <p class="price zmw" style="display:none;">ZK 2,750</p>
+        <div class="card-buttons">
+          <a href="https://wa.me/260976259425?text=Hi%2C%20I%27d%20like%20to%20book%20Bungee%20Jumping" class="btn book-now">Book Now</a>
+          <a href="services/bungee-jumping.html" class="btn preview">Preview</a>
+        </div>
+      </div>
+      <div class="service-card">
+        <img src="assets/images/banners/devils-pool.jpg" alt="Devil's Pool"/>
+        <h3>Devil's Pool - Livingstone Island</h3>
+        <p class="price usd">$140</p>
+        <p class="price zmw" style="display:none;">ZK 3,500</p>
+        <div class="card-buttons">
+          <a href="https://wa.me/260976259425?text=Hi%2C%20I%27d%20like%20to%20book%20Devil%27s%20Pool%20Tour" class="btn book-now">Book Now</a>
+          <a href="services/devils-pool-livingstone-island.html" class="btn preview">Preview</a>
+        </div>
+      </div>
+    </div>
+    <div class="view-all-container">
+      <a href="services.html" class="view-all-btn">View All Tours</a>
+    </div>
+  </section>
+
+  <section class="social-section">
+    <h2>Follow & Review Us</h2>
+    <div class="social-buttons">
+      <a href="https://www.zambiadirectory.com/livingstone/tourism-accommodation/adorable-travel-and-tours" target="_blank" class="social-btn zambiadirectory">Zambia Directory</a>
+      <a href="https://web.facebook.com/profile.php?id=100082251351582" target="_blank" class="social-btn facebook">Facebook</a>
+      <a href="https://www.tripadvisor.com/Attraction_Review-g298089-d19525541-Reviews-Adorable_Travel_and_Tours-Livingstone_Southern_Province.html" target="_blank" class="social-btn tripadvisor">TripAdvisor</a>
+    </div>
+  </section>
+
+  <a href="https://wa.me/260976259425" class="whatsapp-float" target="_blank" aria-label="Chat on WhatsApp">
+    <img src="assets/images/whatsapp-icon.png" alt="WhatsApp" />
+  </a>
+
+  <footer class="footer">
+    <p>&copy; 2025 Adorable Travel and Tours | Livingstone, Zambia</p>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const slides = document.querySelectorAll('.hero .slide');
+      let current = 0;
+      function showNext() {
+        slides[current].classList.remove('active');
+        current = (current + 1) % slides.length;
+        slides[current].classList.add('active');
+      }
+      setInterval(showNext, 7000);
+    });
+  </script>
+</body>
+</html>

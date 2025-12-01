@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Mukuni Village Tour | Adorable Travel and Tours</title>
+  <link rel="stylesheet" href="../assets/css/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="nav-logo">
+        <img src="../assets/images/logo.png" alt="Adorable Travel and Tours Logo" />
+      </div>
+      <ul class="nav-links">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../services.html">Services</a></li>
+        <li><a href="../about.html">About Us</a></li>
+        <li><a href="../contact.html">Contact</a></li>
+      </ul>
+      <div class="currency-selector">
+        <select id="currencySwitch">
+          <option value="USD">USD</option>
+          <option value="ZMW">ZMW</option>
+        </select>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Banner – FULL COVER -->
+  <header class="hero">
+    <img src="../assets/images/banners/mukuni-village.jpg" alt="Mukuni Village Cultural Tour" class="hero-img" />
+    <div class="hero-overlay">
+      <h1>Mukuni Village Tour</h1>
+      <p>Connect with Zambian heritage — drumming, crafts, and stories from the heart of the village</p>
+    </div>
+  </header>
+
+  <!-- Price Features Banner -->
+  <div class="price-features-banner">
+    <div class="price-amount">
+      <span class="price usd"><strong>$50</strong> per person</span>
+      <span class="price zmw" style="display:none;"><strong>ZK 1,250</strong> per person</span>
+    </div>
+    <div class="price-benefits">
+      <span class="benefit">✅ Free Date Change</span>
+      <span class="benefit">✅ No Booking Fees</span>
+      <span class="benefit">✅ Instant Confirmation</span>
+    </div>
+    <div class="offer-banner">
+      🎁 Use code <span class="offer-code">FLAT10</span>, <span class="offer-code">FLAT5HOLI</span>, or <span class="offer-code">SAVE5</span> on WhatsApp!
+    </div>
+  </div>
+
+  <!-- Service Content -->
+  <section class="service-content">
+    <div class="container">
+
+      <section class="content-block">
+        <h2>🥁 A Genuine Zambian Cultural Experience</h2>
+        <p>
+          Step into the rhythms of rural Zambia with a guided visit to **Mukuni Village** — home to the proud Leya people, traditional guardians of the Victoria Falls area.
+        </p>
+        <p>
+          You’ll be welcomed with traditional song and dance, then taken to the **Chief’s palace**, **family homesteads**, and **local craft markets**. 
+          Try your hand at **basket weaving**, join a **communal drumming session**, and taste **authentic Zambian dishes** made with local ingredients.
+        </p>
+        <p>
+          This is more than a tour — it’s a meaningful cultural exchange that supports the village directly.
+        </p>
+      </section>
+
+      <section class="content-block">
+        <h2>✅ What’s Included</h2>
+        <div class="inclusion-grid">
+          <div class="inclusion-item">Hotel pickup & drop-off in Livingstone</div>
+          <div class="inclusion-item">Village entry fees</div>
+          <div class="inclusion-item">Mineral water & local drinks</div>
+          <div class="inclusion-item">Guided cultural activities</div>
+        </div>
+        <h3 style="margin-top: 20px; color: var(--accent-red);">❌ Not Included</h3>
+        <p>Alcoholic beverages, souvenirs, tips.</p>
+      </section>
+
+      <!-- Map -->
+      <section class="map-block">
+        <h2>📍 Tour Location</h2>
+        <img src="../assets/images/maps/mukuni-village.jpg" alt="Mukuni Village Map" class="map-img" />
+        <p class="map-caption">Mukuni Village, Mukuni, Southern Province, Zambia</p>
+      </section>
+    </div>
+  </section>
+
+  <!-- Social Section -->
+  <section class="social-section">
+    <h2>Follow & Review Us</h2>
+    <div class="social-buttons">
+      <a href="https://www.zambiadirectory.com/livingstone/tourism-accommodation/adorable-travel-and-tours" target="_blank" class="social-btn zambiadirectory">Zambia Directory</a>
+      <a href="https://web.facebook.com/profile.php?id=100082251351582" target="_blank" class="social-btn facebook">Facebook</a>
+      <a href="https://www.tripadvisor.com/Attraction_Review-g298089-d19525541-Reviews-Adorable_Travel_and_Tours-Livingstone_Southern_Province.html" target="_blank" class="social-btn tripadvisor">TripAdvisor</a>
+      <a href="https://www.realadventures.com/1287190_Adorable-Travel-and-Tours" target="_blank" class="social-btn realadventures">RealAdventures</a>
+    </div>
+  </section>
+
+  <!-- Floating Book Now + Price -->
+  <div class="book-now-float-container">
+    <div class="book-now-price usd">$50</div>
+    <div class="book-now-price zmw" style="display:none;">ZK 1,250</div>
+    <a href="https://wa.me/260976259425?text=Hi%2C%20I%27d%20like%20to%20book%20the%20Mukuni%20Village%20Tour%20for%20%5Bnumber%5D%20people.%20I%27ll%20use%20code%20FLAT10." 
+       class="book-now-btn" 
+       target="_blank">
+      BOOK NOW
+    </a>
+  </div>
+
+  <footer class="footer">
+    <p>&copy; 2025 Adorable Travel and Tours | Livingstone, Zambia</p>
+  </footer>
+
+  <script src="../assets/js/main.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const currencySwitch = document.getElementById('currencySwitch');
+      const floatUSD = document.querySelector('.book-now-price.usd');
+      const floatZMW = document.querySelector('.book-now-price.zmw');
+
+      currencySwitch.addEventListener('change', () => {
+        if (currencySwitch.value === 'USD') {
+          floatUSD.style.display = 'block';
+          floatZMW.style.display = 'none';
+        } else {
+          floatUSD.style.display = 'none';
+          floatZMW.style.display = 'block';
+        }
+      });
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Airport Transfers – Livingstone | Adorable Travel and Tours</title>
+  <link rel="stylesheet" href="../assets/css/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="nav-logo">
+        <img src="../assets/images/logo.png" alt="Adorable Travel and Tours Logo" />
+      </div>
+      <ul class="nav-links">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../services.html">Services</a></li>
+        <li><a href="../about.html">About Us</a></li>
+        <li><a href="../contact.html">Contact</a></li>
+      </ul>
+      <div class="currency-selector">
+        <select id="currencySwitch">
+          <option value="USD">USD</option>
+          <option value="ZMW">ZMW</option>
+        </select>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Banner – FULL COVER -->
+  <header class="hero">
+    <img src="../assets/images/banners/airport-transfer.jpg" alt="Livingstone Airport Transfer" class="hero-img" />
+    <div class="hero-overlay">
+      <h1>Airport Transfers – Livingstone</h1>
+      <p>Stress-free pickup from Harry Mwanga Nkumbula International Airport</p>
+    </div>
+  </header>
+
+  <!-- Price Features Banner -->
+  <div class="price-features-banner">
+    <div class="price-amount">
+      <span class="price usd"><strong>$15</strong> per person</span>
+      <span class="price zmw" style="display:none;"><strong>ZK 375</strong> per person</span>
+    </div>
+    <div class="price-benefits">
+      <span class="benefit">✅ Free Date Change</span>
+      <span class="benefit">✅ No Booking Fees</span>
+      <span class="benefit">✅ Instant Confirmation</span>
+    </div>
+  </div>
+
+  <!-- Service Content -->
+  <section class="service-content">
+    <div class="container">
+
+      <section class="content-block">
+        <h2>🚗 Reliable Airport Transfers – From Landing to Lobby</h2>
+        <p>
+          Arrive in Livingstone and skip the hassle. Our airport shuttle meets you at **Harry Mwanga Nkumbula International Airport** with a friendly, professional driver ready to take you straight to your hotel or lodge.
+        </p>
+        <p>
+          Every transfer includes an **air-conditioned vehicle**, help with your luggage, and a bottle of **mineral water** — all at a fixed, affordable rate.
+        </p>
+        <p>
+          We monitor your flight in real time, so if you’re delayed, we wait — no extra charge.
+        </p>
+      </section>
+
+      <section class="content-block">
+        <h2>✅ What’s Included</h2>
+        <div class="inclusion-grid">
+          <div class="inclusion-item">Air-conditioned vehicle</div>
+          <div class="inclusion-item">Professional, English-speaking driver</div>
+          <div class="inclusion-item">Luggage assistance</div>
+          <div class="inclusion-item">Mineral water</div>
+        </div>
+        <h3 style="margin-top: 20px; color: var(--accent-red);">❌ Not Included</h3>
+        <p>Zimbabwe visa (if applicable), tips.</p>
+      </section>
+
+      <section class="content-block">
+        <h2>🚌 Need a Bigger Vehicle?</h2>
+        <p>
+          We also offer **private vans, minibuses, and coaches** for groups. Just mention your group size when you book.
+        </p>
+      </section>
+
+      <!-- Map -->
+      <section class="map-block">
+        <h2>📍 Pickup Location</h2>
+        <img src="../assets/images/maps/livingstone-airport.jpg" alt="Livingstone Airport Map" class="map-img" />
+        <p class="map-caption">Harry Mwanga Nkumbula International Airport, Livingstone, Zambia</p>
+      </section>
+    </div>
+  </section>
+
+  <!-- Social Section -->
+  <section class="social-section">
+    <h2>Follow & Review Us</h2>
+    <div class="social-buttons">
+      <a href="https://www.zambiadirectory.com/livingstone/tourism-accommodation/adorable-travel-and-tours" target="_blank" class="social-btn zambiadirectory">Zambia Directory</a>
+      <a href="https://web.facebook.com/profile.php?id=100082251351582" target="_blank" class="social-btn facebook">Facebook</a>
+      <a href="https://www.tripadvisor.com/Attraction_Review-g298089-d19525541-Reviews-Adorable_Travel_and_Tours-Livingstone_Southern_Province.html" target="_blank" class="social-btn tripadvisor">TripAdvisor</a>
+      <a href="https://www.realadventures.com/1287190_Adorable-Travel-and-Tours" target="_blank" class="social-btn realadventures">RealAdventures</a>
+    </div>
+  </section>
+
+  <!-- Floating Book Now + Price -->
+  <div class="book-now-float-container">
+    <div class="book-now-price usd">$15</div>
+    <div class="book-now-price zmw" style="display:none;">ZK 375</div>
+    <a href="https://wa.me/260976259425?text=Hi%2C%20I%27d%20like%20to%20book%20an%20Airport%20Transfer%20from%20Livingstone%20Airport%20for%20%5Bnumber%5D%20people.%20Flight%20number%3A%20%5Bif%20known%5D" 
+       class="book-now-btn" 
+       target="_blank">
+      BOOK NOW
+    </a>
+  </div>
+
+  <footer class="footer">
+    <p>&copy; 2025 Adorable Travel and Tours | Livingstone, Zambia</p>
+  </footer>
+
+  <script src="../assets/js/main.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const currencySwitch = document.getElementById('currencySwitch');
+      const floatUSD = document.querySelector('.book-now-price.usd');
+      const floatZMW = document.querySelector('.book-now-price.zmw');
+
+      currencySwitch.addEventListener('change', () => {
+        if (currencySwitch.value === 'USD') {
+          floatUSD.style.display = 'block';
+          floatZMW.style.display = 'none';
+        } else {
+          floatUSD.style.display = 'none';
+          floatZMW.style.display = 'block';
+        }
+      });
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Helicopter Flight – Victoria Falls | Adorable Travel and Tours</title>
+  <link rel="stylesheet" href="../assets/css/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="nav-logo">
+        <img src="../assets/images/logo.png" alt="Adorable Travel and Tours Logo" />
+      </div>
+      <ul class="nav-links">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../services.html">Services</a></li>
+        <li><a href="../about.html">About Us</a></li>
+        <li><a href="../contact.html">Contact</a></li>
+      </ul>
+      <div class="currency-selector">
+        <select id="currencySwitch">
+          <option value="USD">USD</option>
+          <option value="ZMW">ZMW</option>
+        </select>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Banner – FULL COVER -->
+  <header class="hero">
+    <img src="../assets/images/banners/helicopter-flight.jpg" alt="Helicopter Flight over Victoria Falls" class="hero-img" />
+    <div class="hero-overlay">
+      <h1>Helicopter Flight – Victoria Falls</h1>
+      <p>See the Falls from above — 15 minutes you’ll never forget</p>
+    </div>
+  </header>
+
+  <!-- Price Features Banner -->
+  <div class="price-features-banner">
+    <div class="price-amount">
+      <span class="price usd"><strong>$195</strong> per person</span>
+      <span class="price zmw" style="display:none;"><strong>ZK 4,875</strong> per person</span>
+    </div>
+    <div class="price-benefits">
+      <span class="benefit">✅ Free Date Change</span>
+      <span class="benefit">✅ No Booking Fees</span>
+      <span class="benefit">✅ Instant Confirmation</span>
+    </div>
+  </div>
+
+  <!-- Service Content -->
+  <section class="service-content">
+    <div class="container">
+
+      <section class="content-block">
+        <h2>✨ Flight of Angels – 15 Minutes Over the Falls</h2>
+        <p>
+          Take off from Livingstone and soar over Victoria Falls in a 15-minute “Flight of Angels” helicopter tour. 
+          You’ll see the full sweep of the Falls, the deep Batoka Gorge, the Zambezi River, and mist rainbows from a view few ever experience.
+        </p>
+        <p>
+          Perfect for couples, families, or solo travellers who want a quick but unforgettable aerial perspective of one of the Seven Natural Wonders of the World.
+        </p>
+        <p>
+          Flights run daily, weather permitting, with hotel pickup and drop-off included.
+        </p>
+      </section>
+
+      <section class="content-block">
+        <h2>📹 Want a Video of Your Flight?</h2>
+        <p>
+          A high-quality video of your flight is available to buy after you land:  
+          <strong>USD $20</strong> or <strong>ZMK 500</strong>.
+        </p>
+      </section>
+
+      <section class="content-block">
+        <h2>✅ What’s Included</h2>
+        <div class="inclusion-grid">
+          <div class="inclusion-item">15-minute scenic helicopter flight</div>
+          <div class="inclusion-item">Hotel pickup & drop-off in Livingstone</div>
+          <div class="inclusion-item">Safety briefing & experienced pilot</div>
+        </div>
+        <h3 style="margin-top: 20px; color: var(--accent-red);">❌ Not Included</h3>
+        <p>Zimbabwe visa (if you’re crossing the border), video footage (optional extra).</p>
+      </section>
+
+      <!-- Map -->
+      <section class="map-block">
+        <h2>📍 Departure Point</h2>
+        <img src="../assets/images/maps/livingstone-helicopter.jpg" alt="Helicopter Departure Location Map" class="map-img" />
+        <p class="map-caption">Livingstone’s Adventure, Sichango Road, Livingstone, Zambia</p>
+      </section>
+    </div>
+  </section>
+
+  <!-- Social Section -->
+  <section class="social-section">
+    <h2>Follow & Review Us</h2>
+    <div class="social-buttons">
+      <a href="https://www.zambiadirectory.com/livingstone/tourism-accommodation/adorable-travel-and-tours" target="_blank" class="social-btn zambiadirectory">Zambia Directory</a>
+      <a href="https://web.facebook.com/profile.php?id=100082251351582" target="_blank" class="social-btn facebook">Facebook</a>
+      <a href="https://www.tripadvisor.com/Attraction_Review-g298089-d19525541-Reviews-Adorable_Travel_and_Tours-Livingstone_Southern_Province.html" target="_blank" class="social-btn tripadvisor">TripAdvisor</a>
+      <a href="https://www.realadventures.com/1287190_Adorable-Travel-and-Tours" target="_blank" class="social-btn realadventures">RealAdventures</a>
+    </div>
+  </section>
+
+  <!-- Floating Book Now + Price -->
+  <div class="book-now-float-container">
+    <div class="book-now-price usd">$195</div>
+    <div class="book-now-price zmw" style="display:none;">ZK 4,875</div>
+    <a href="https://wa.me/260976259425?text=Hi%2C%20I%27d%20like%20to%20book%20the%2015-minute%20Helicopter%20Flight%20for%20%5Bnumber%5D%20people.%20Please%20include%20video%20footage%20if%20possible." 
+       class="book-now-btn" 
+       target="_blank">
+      BOOK NOW
+    </a>
+  </div>
+
+  <footer class="footer">
+    <p>&copy; 2025 Adorable Travel and Tours | Livingstone, Zambia</p>
+  </footer>
+
+  <script src="../assets/js/main.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const currencySwitch = document.getElementById('currencySwitch');
+      const floatUSD = document.querySelector('.book-now-price.usd');
+      const floatZMW = document.querySelector('.book-now-price.zmw');
+
+      currencySwitch.addEventListener('change', () => {
+        if (currencySwitch.value === 'USD') {
+          floatUSD.style.display = 'block';
+          floatZMW.style.display = 'none';
+        } else {
+          floatUSD.style.display = 'none';
+          floatZMW.style.display = 'block';
+        }
+      });
+    });
+  </script>
+</body>
+</html>
